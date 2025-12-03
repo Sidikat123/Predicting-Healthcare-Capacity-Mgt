@@ -1,0 +1,12 @@
+model/mlruns/
+model/__pycache__/
+model/sarimax_model.pkl
+model\sarimax_model_optimized.pkl
+model\sarimax_weekly_model.joblib
+venv/
+.DS_Store
+.env
+data\cleaned_data.csv
+Dataset-medoptix
+exp
+EDA.ipynb

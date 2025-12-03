@@ -1,0 +1,28 @@
+sqlalchemy
+python-dotenv
+requests
+pandas
+pymysql
+fastapi
+ipykernel
+statsmodels
+prophet
+scikit-learn
+matplotlib
+seaborn
+mlflow
+shap
+pmdarima
+huggingface-hub
+python-dotenv
+plotly
+streamlit
+
+
+
+# Terminologies & Components of Docker
+#-Docker Daemon / Docker Engine: The core service that runs on the host machine and manages Docker containers, images, networks, and storage volumes.
+#-Docker images: Package application as images
+#-Docker containers: Running instance of the images
+#-Docker hub: A repository for docker images
+#-Docker Compose: A subset or extension that allows to run and manage multiple container running at the same time.
